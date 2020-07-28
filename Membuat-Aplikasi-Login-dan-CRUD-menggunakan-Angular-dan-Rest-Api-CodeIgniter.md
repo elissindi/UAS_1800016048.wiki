@@ -161,15 +161,28 @@
 
 # Hasilnya
 
-### Tampilan Login 
+* Tampilan Login 
 
-    ![3](https://user-images.githubusercontent.com/62318295/88667064-15465e00-d10b-11ea-8952-e89239efa3f2.PNG)
+  ![3](https://user-images.githubusercontent.com/62318295/88668126-6a36a400-d10c-11ea-96e1-8f009ba7a8c5.PNG)
 
-### Tampilan Login 
-### Tampilan Login 
-### Tampilan Login 
-![7](https://user-images.githubusercontent.com/62318295/88666999-065fab80-d10b-11ea-8e2e-c1fd0e8ab119.PNG)
-![8](https://user-images.githubusercontent.com/62318295/88667043-1081aa00-d10b-11ea-8af9-f2ad2978a068.PNG)
+* Notifikasi Password dan email harus diisi
 
-![5](https://user-images.githubusercontent.com/62318295/88667169-33ac5980-d10b-11ea-9bc8-b4afbeb74fd2.PNG)
-![6](https://user-images.githubusercontent.com/62318295/88667182-39a23a80-d10b-11ea-99dd-6f25de199bec.PNG)
+  ![4 1](https://user-images.githubusercontent.com/62318295/88668131-6c006780-d10c-11ea-83dc-769118ecf5d3.PNG)
+
+  ![4](https://user-images.githubusercontent.com/62318295/88668137-6dca2b00-d10c-11ea-9ec7-1f1aa9b3b320.PNG)
+ 
+* Tampilan Tambah Data (Create)
+
+  ![5](https://user-images.githubusercontent.com/62318295/88668151-715db200-d10c-11ea-8b58-e41dad18324b.PNG)
+
+* Tampilan Detail Data (Read)
+
+  ![6](https://user-images.githubusercontent.com/62318295/88668165-7589cf80-d10c-11ea-84fa-d7d2e5ab88eb.PNG)
+
+* Tampilan Mengedit Data (Update)
+
+  ![8](https://user-images.githubusercontent.com/62318295/88668115-673bb380-d10c-11ea-8706-0fb11177621e.PNG)
+
+* Tampilan Hapus Data (Delete)
+
+  ![7](https://user-images.githubusercontent.com/62318295/88668189-7f133780-d10c-11ea-8cb7-6be385212089.PNG)
