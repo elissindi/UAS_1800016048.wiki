@@ -1,9 +1,9 @@
-### Yang dibutuhkan untuk membuat aplikasi
+# Yang dibutuhkan untuk membuat aplikasi
 1. Instalasi Angular
 2. Instalasi CodeIgniter
 3. Data server / Rest Api
 
-### Langkah-Langkah
+# Langkah-Langkah
 1. Masukan perintah **ng new login-apl** untuk  membuat aplikasi angular dengan nama login-apl. Jawab **y** untuk pertanyaan 'Would you like to uadd angular routing?' dan pada pertanyaan 'Which stylesheet format do you like to use?' jawab **CSS**.
 
    ![1](https://user-images.githubusercontent.com/62318295/88642249-727de780-d0ea-11ea-8224-1cbfe2adca71.PNG)
@@ -135,3 +135,41 @@
     ![59](https://user-images.githubusercontent.com/62318295/88649851-6ac24100-d0f2-11ea-8c7c-3f382c372372.PNG)
 
     ![60](https://user-images.githubusercontent.com/62318295/88649855-6c8c0480-d0f2-11ea-9924-273747c122e9.PNG)
+
+20. Selanjutnya, membuat rest api. buka localhost/phpmyadmin. buat databasenya seperti berikut.
+
+    ![77](https://user-images.githubusercontent.com/62318295/88666134-d82d9c00-d109-11ea-9730-7e5bd4cfb3be.PNG)
+
+21. unduh terlebih dahulu codeigniter 3 di  https://codeigniter.com/download. ekstrak file, lalu ubah nama folder menjadi rest-api. Lalu, pindahkan folder ke xampp/htdocs.
+
+    ![71](https://user-images.githubusercontent.com/62318295/88666087-c946e980-d109-11ea-9e90-93790e3e782c.PNG)
+
+22. Buka folder rest-api di editor. Lalu, buka file Application/Config/Database.php , sesuaikan menjadi seperti berikut ini.
+
+    ![72](https://user-images.githubusercontent.com/62318295/88666093-cba94380-d109-11ea-83ef-a742a0075355.PNG)
+
+23. Buat file Api.php di dalam folder Controllers.
+
+    ![73](https://user-images.githubusercontent.com/62318295/88666097-ccda7080-d109-11ea-881e-04ddba479db5.PNG)
+
+24. Sesuaikan skrip kode nya menjadi seperti di bawah ini.
+
+    ![74](https://user-images.githubusercontent.com/62318295/88666100-ce0b9d80-d109-11ea-9589-27d329b5238b.PNG)
+
+    ![75](https://user-images.githubusercontent.com/62318295/88666105-cf3cca80-d109-11ea-9f75-a1fd2230bd7c.PNG)
+    
+
+# Hasilnya
+
+### Tampilan Login 
+
+    ![3](https://user-images.githubusercontent.com/62318295/88667064-15465e00-d10b-11ea-8952-e89239efa3f2.PNG)
+
+### Tampilan Login 
+### Tampilan Login 
+### Tampilan Login 
+![7](https://user-images.githubusercontent.com/62318295/88666999-065fab80-d10b-11ea-8e2e-c1fd0e8ab119.PNG)
+![8](https://user-images.githubusercontent.com/62318295/88667043-1081aa00-d10b-11ea-8af9-f2ad2978a068.PNG)
+
+![5](https://user-images.githubusercontent.com/62318295/88667169-33ac5980-d10b-11ea-9bc8-b4afbeb74fd2.PNG)
+![6](https://user-images.githubusercontent.com/62318295/88667182-39a23a80-d10b-11ea-99dd-6f25de199bec.PNG)
